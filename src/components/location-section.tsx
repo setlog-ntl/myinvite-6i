@@ -82,10 +82,10 @@ export function LocationSection({ config }: Props) {
               <summary>{'\uC774\uC6A9 \uC548\uB0B4'}</summary>
               <div className="inv-details-body">
                 {config.parkingInfo && (
-                  <p className="inv-info-line">{'\u{1F17F}\u{FE0F}'} {config.parkingInfo}</p>
+                  <p className="inv-info-line"><strong>{'\uC8FC\uCC28'}</strong> {config.parkingInfo}</p>
                 )}
                 {config.transitInfo && (
-                  <p className="inv-info-line">{'\u{1F68C}'} {config.transitInfo}</p>
+                  <p className="inv-info-line"><strong>{'\uAD50\uD1B5'}</strong> {config.transitInfo}</p>
                 )}
               </div>
             </details>

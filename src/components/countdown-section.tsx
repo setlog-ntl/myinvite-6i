@@ -88,7 +88,7 @@ function FlipCard({ value, label }: { value: number; label: string }) {
             transform: flipping ? 'rotateX(-15deg)' : 'rotateX(0deg)',
           }}
         >
-          <span className="tabular-nums" style={{ fontSize: '1.5rem', fontWeight: 700, color: 'var(--inv-accent-solid)' }}>
+          <span className="tabular-nums" style={{ fontFamily: 'var(--inv-font-display)', fontSize: '1.5rem', fontWeight: 700, color: 'var(--inv-accent-solid)' }}>
             {String(display).padStart(2, '0')}
           </span>
         </div>
@@ -101,7 +101,7 @@ function FlipCard({ value, label }: { value: number; label: string }) {
 function SimpleCounter({ value, label }: { value: number; label: string }) {
   return (
     <div className="text-center px-2">
-      <div className="tabular-nums" style={{ fontSize: '1.75rem', fontWeight: 700, color: 'var(--inv-accent-solid)', lineHeight: 1.2 }}>
+      <div className="tabular-nums" style={{ fontFamily: 'var(--inv-font-display)', fontSize: '1.75rem', fontWeight: 700, color: 'var(--inv-accent-solid)', lineHeight: 1.2 }}>
         {String(value).padStart(2, '0')}
       </div>
       <div className="inv-counter-label" style={{ marginTop: '0.375rem' }}>{label}</div>
@@ -147,12 +147,13 @@ export function CountdownSection({ config }: Props) {
           </div>
         )}
         {timeLeft?.expired && (
-          <div className="mb-6" style={{ animation: 'celebrate-bounce 2s ease-in-out infinite' }}>
-            <div className="mx-auto inv-card" style={{ maxWidth: '280px', padding: '1.5rem', borderTop: '3px solid var(--inv-accent)' }}>
-              <span style={{ fontSize: '2.5rem', display: 'block', marginBottom: '0.5rem' }}>{'\u{1F389}'}</span>
-              <p style={{ fontSize: '1.125rem', fontWeight: 600, color: 'var(--inv-accent-solid)' }}>
-                {'\u{2728}'} {'\uD589\uC0AC\uAC00 \uC2DC\uC791\uB418\uC5C8\uC2B5\uB2C8\uB2E4!'} {'\u{2728}'}
-              </p>
+          <div className="inv-dday-today">
+            <div className="inv-headline-divider" aria-hidden="true">
+              <span className="inv-headline-divider-mark">&#10022;</span>
+            </div>
+            <p className="inv-dday-today-text">{'\uC624\uB298, \uC18C\uC911\uD55C \uBD84\uB4E4\uACFC \uD568\uAED8\uD569\uB2C8\uB2E4'}</p>
+            <div className="inv-headline-divider" aria-hidden="true">
+              <span className="inv-headline-divider-mark">&#10022;</span>
             </div>
           </div>
         )}

@@ -26,7 +26,7 @@ export function HostsSection({ config }: Props) {
               ) : (
                 <div
                   className="inv-host-avatar inv-host-avatar--initial"
-                  style={{ background: 'linear-gradient(135deg, var(--inv-gradient-from), var(--inv-gradient-to))', color: '#fff' }}
+                  style={{ background: 'var(--inv-accent-soft)', border: '1px solid var(--inv-accent)', color: 'var(--inv-accent-solid)' }}
                 >
                   {host.name.charAt(0)}
                 </div>
